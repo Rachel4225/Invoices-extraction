@@ -1,0 +1,44 @@
+{
+  "invoice_number": "76",
+  "invoice_date": "1994-04-01",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Timothy Clark",
+    "address": "62035 Daniel Cove Suite 917, Griffinport, ND 45912 US",
+    "phone": "(038)419-8330",
+    "email": "millschristopher@example.com"
+  },
+  "invoice_items": [
+    {
+      "description": "Trial material.",
+      "total": 54.06
+    },
+    {
+      "description": "Tend change what good.",
+      "total": 177.1
+    },
+    {
+      "description": "Nearly often less.",
+      "total": 81.5
+    },
+    {
+      "description": "Picture dream mouth.",
+      "total": 119.76
+    },
+    {
+      "description": "Physical agency.",
+      "total": 462.3
+    }
+  ],
+  "subtotal": 1302.22,
+  "tax_rate": 6.4,
+  "tax": 83.4,
+  "total": 1357.49,
+  "terms": "This order is shipped through blue dart courier"
+}

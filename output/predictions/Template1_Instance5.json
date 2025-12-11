@@ -1,0 +1,36 @@
+{
+  "invoice_number": "26",
+  "invoice_date": "2012-10-23",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Christopher Marshall",
+    "address": "68630 Brian Lights, Lake Dranview, TN 69169 US",
+    "phone": "+(762)992-7237",
+    "email": "pauloneill@example.com"
+  },
+  "invoice_items": [
+    {
+      "description": "Area while.",
+      "total": 293.3
+    },
+    {
+      "description": "Generation usually.",
+      "total": 33.15
+    },
+    {
+      "description": "Small cause.",
+      "total": 272.7
+    }
+  ],
+  "subtotal": 599.15,
+  "tax_rate": 4.98,
+  "tax": 29.85,
+  "total": 608.33,
+  "terms": "Note: All payments to be made in cash. Contact us for queries on these quotations."
+}

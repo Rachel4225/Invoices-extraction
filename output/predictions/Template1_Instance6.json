@@ -1,0 +1,36 @@
+{
+  "invoice_number": "27",
+  "invoice_date": "2014-06-08",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Jason Williams",
+    "address": "96555 Andrew Prairie Apt. 533 South Jeffreymouth, NJ 42421 US",
+    "phone": "+1(24)182-1796",
+    "email": "rickgould@example.org"
+  },
+  "invoice_items": [
+    {
+      "description": "Maybe world.",
+      "total": 87.93
+    },
+    {
+      "description": "Anything activity performance.",
+      "total": 486.9
+    },
+    {
+      "description": "A effect many.",
+      "total": 38.16
+    }
+  ],
+  "subtotal": 612.99,
+  "tax_rate": 3.74,
+  "tax": 22.93,
+  "total": 610.54,
+  "terms": "Thank you for choosing us!"
+}

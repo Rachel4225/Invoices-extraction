@@ -1,0 +1,32 @@
+{
+  "invoice_number": "46",
+  "invoice_date": "2016-12-13",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Kenneth Phillips",
+    "address": "4817 Williams Tunnel Apt. 179, West Stanley, AR 96105 US",
+    "phone": "(081) 577-2718",
+    "email": "davidrherrera@example.org"
+  },
+  "invoice_items": [
+    {
+      "description": "New staff myself.",
+      "total": 31.74
+    },
+    {
+      "description": "Team.",
+      "total": 75.1
+    }
+  ],
+  "subtotal": 106.84,
+  "tax_rate": 3.25,
+  "tax": 3.47,
+  "total": 107.48,
+  "terms": "Thank you for choosing us!"
+}

@@ -1,0 +1,40 @@
+{
+  "invoice_number": "13",
+  "invoice_date": "2018-11-09",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Christine Wilcox",
+    "address": "25064 Luna Street Apt. 712, Howardmouth, PR 81788 US",
+    "phone": "+(561)861-5340",
+    "email": "paulkerri@example.net"
+  },
+  "invoice_items": [
+    {
+      "description": "Watch sit.",
+      "total": 417.2
+    },
+    {
+      "description": "Check table can.",
+      "total": 199.5
+    },
+    {
+      "description": "Any knowledge.",
+      "total": 38.44
+    },
+    {
+      "description": "Simply miss decision.",
+      "total": 419.1
+    }
+  ],
+  "subtotal": 1074.24,
+  "tax_rate": 4.51,
+  "tax": 48.4,
+  "total": 1077.74,
+  "terms": "Thank you for choosing us!"
+}

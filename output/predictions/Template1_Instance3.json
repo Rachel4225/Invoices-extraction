@@ -1,0 +1,36 @@
+{
+  "invoice_number": "91",
+  "invoice_date": "2018-01-21",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Clifford Hubbard",
+    "address": "816 Tran Plaza Apt. 249, Rebeccabury, KS 60646 US",
+    "phone": "+(871)109-5778",
+    "email": "markgomez@example.com"
+  },
+  "invoice_items": [
+    {
+      "description": "Turn compare throw.",
+      "total": 127.52
+    },
+    {
+      "description": "Exist significant know.",
+      "total": 60.02
+    },
+    {
+      "description": "Use exactly soldier class.",
+      "total": 328.92
+    }
+  ],
+  "subtotal": 516.46,
+  "tax_rate": 6.71,
+  "tax": 34.66,
+  "total": 529.33,
+  "terms": "Thank you for choosing us!"
+}

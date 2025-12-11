@@ -1,0 +1,44 @@
+{
+  "invoice_number": "40",
+  "invoice_date": "1998-12-22",
+  "invoice_type": null,
+  "issuer": {
+    "name": "Thompson and Sons",
+    "address": "16424 Timothy Mission, Markville, AK 58294 US",
+    "phone": null,
+    "email": "melvin40@example.net"
+  },
+  "recipient": {
+    "name": "Felicia Maldonado",
+    "address": "7517 Joshua Courts, North Thomas, PA 12435 US",
+    "phone": "+(769)860-2976",
+    "email": "perrydonna@example.net"
+  },
+  "invoice_items": [
+    {
+      "description": "His consider.",
+      "total": 54.84
+    },
+    {
+      "description": "Science.",
+      "total": 67.31
+    },
+    {
+      "description": "Rule think possible.",
+      "total": 33.23
+    },
+    {
+      "description": "That catch.",
+      "total": 11.06
+    },
+    {
+      "description": "Fact subject.",
+      "total": 50.55
+    }
+  ],
+  "subtotal": 575.66,
+  "tax_rate": 3.03,
+  "tax": 17.44,
+  "total": 581.47,
+  "terms": "Total payment due in 14 days."
+}
